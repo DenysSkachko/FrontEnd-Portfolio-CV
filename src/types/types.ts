@@ -6,6 +6,7 @@ export type Project = {
   git?: string
   youtube?: string
   tech?: Skill['title'][]
+  color?: string
 }
 
 export type Skill = {

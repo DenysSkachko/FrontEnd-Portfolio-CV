@@ -10,7 +10,7 @@ const App = () => {
     <>
       <Header />
       <main className="max-w-5xl mx-auto pt-20 min-h-screen select-none">
-        <section className="min-h-120 h-full bg-dark p-2 sm:p-4 md:p-6 lg:p-8 xl:p-10 rounded-md border border-dark-hover overflow-hidden">
+        <section className="h-full bg-dark p-2 sm:p-4 md:p-6 lg:p-8 xl:p-10 rounded-md border border-dark-hover overflow-hidden">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />

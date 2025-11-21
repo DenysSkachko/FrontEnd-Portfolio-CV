@@ -17,6 +17,7 @@ export const projectData = [
       'Git',
       'GitHub',
     ],
+    color: '#8a2d3b'
   },
   {
     title: 'D&D Hub',
@@ -26,6 +27,7 @@ export const projectData = [
     git: 'https://github.com/DenysSkachko/DnD-CreateHeroWeb',
     youtube: 'https://www.youtube.com/watch?v=w5DDEiC17XI&t',
     tech: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase', 'Zustand', 'TanStack', 'Git', 'GitHub', 'Vercel'],
+    color: '#6b4c99'
   },
   {
     title: 'Playground App',
@@ -46,6 +48,7 @@ export const projectData = [
       'npm',
       'GitHub',
     ],
+    color: '#ef233c'
   },
   {
     title: 'Tutors Planner App',
@@ -54,6 +57,7 @@ export const projectData = [
     link: 'https://planner-pet.vercel.app/',
     git: 'https://github.com/DenysSkachko/ReactPlanner',
     tech: ['Tailwind', 'TypeScript', 'React', 'Vite', 'Framer Motion', 'GSAP', 'Vercel', 'npm', 'GitHub'],
+    color: '#3c3d37'
   },
   {
     title: 'Social Media App',
@@ -75,6 +79,7 @@ export const projectData = [
       'Mongoose',
       'MongoDB'
     ],
+    color: '#1f1f22'
   },
   {
     title: 'Metaverse Madness',
@@ -84,6 +89,7 @@ export const projectData = [
     git: 'https://github.com/DenysSkachko/Metaverse-Madness',
     youtube: 'https://www.youtube.com/watch?v=yTHSRYHmGzo',
     tech: ['HTML5', 'React', 'Tailwind', 'JavaScript', 'Vite', 'Framer Motion', 'Git', 'GitHub'],
+    color: '#3e187b'
   },
   {
     title: 'Future Tech',
@@ -91,6 +97,7 @@ export const projectData = [
     video: './FutureVideo.mp4',
     git: 'https://github.com/StormStyle/future.tech',
     tech: ['HTML5', 'SASS', 'JavaScript', 'React', 'Vite', 'WordPress', 'PHP', 'GSAP', 'Git', 'GitHub'],
+    color: '#141414'
   },
   {
     title: 'Wakanda & Sprite',
@@ -98,5 +105,6 @@ export const projectData = [
     video: './WakandaVideo.mp4',
     youtube: 'https://www.youtube.com/watch?v=w5DDEiC17XI&t',
     tech: ['React', 'Tailwind', 'JavaScript', 'Vite', 'GSAP', 'Git', 'GitHub'],
+    color: '#2e8959'
   },
 ]

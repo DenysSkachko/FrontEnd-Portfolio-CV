@@ -18,7 +18,7 @@ const Home = () => {
               link="https://drive.google.com/file/d/164WUAfym1t6yT30txlNZc0BB67FwRq_3/view?usp=sharing"
               className="bg-light-hover text-dark"
             >
-              Download CV
+              <span className="hidden sm:block">Download</span>CV
             </LongLink>
             <LongLink link="https://www.linkedin.com/in/denys-skachko/" className="bg-blue-600 flex">
               LinkedIn

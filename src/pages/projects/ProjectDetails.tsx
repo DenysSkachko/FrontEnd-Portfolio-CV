@@ -76,7 +76,7 @@ const ProjectDetails = () => {
       </Modal>
 
       <section className="space-y-2">
-        <h3 className="bg-accent px-3 py-2 rounded-md">Tech Stack</h3>
+        <h3 className="px-3 py-2 rounded-md" style={{ backgroundColor: selectedProject.color }}>Tech Stack</h3>
         {skills.length > 0 && (
           <ul className="flex flex-wrap gap-2">
             {skills.map((skill) => (

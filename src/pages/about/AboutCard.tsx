@@ -22,7 +22,7 @@ const AboutCard: FC<AboutCardProps> = ({ title, subtitle, period, image, flag, t
           <div className="flex justify-between"><h3 className="font-semibold">
             {title} 
           </h3>
-          {flag && <img src={flag} alt={title} className="w-8 h-5 object-cover rounded-sm" />}</div>
+          {flag && <img src={flag} alt={title} className="hidden sm:block w-8 h-5 object-cover rounded-sm" />}</div>
           {subtitle && <p className="text-sm text-accent">{subtitle}</p>}
         </div>
         {period && <span className="text-sm bg-accent text-dark px-2 py-1 rounded">{period}</span>}

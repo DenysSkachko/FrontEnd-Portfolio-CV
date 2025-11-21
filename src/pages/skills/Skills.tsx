@@ -9,13 +9,13 @@ const Skills = () => {
 
   return (
     <section className="flex flex-col md:flex-row gap-4 md:gap-10">
-      <aside className="flex flex-row flex-wrap md:flex-col gap-2  md:w-50">
+      <aside className="flex flex-row flex-wrap md:flex-col gap-2 md:w-50">
         {skillsTabs.map((tab) => (
           <TabButton key={tab.id} tab={tab} onClick={() => setActiveTab(tab.id)} activeTab={activeTab} />
         ))}
       </aside>
 
-      <section className="flex-1 grid grid-cols-2 sm:grid-cols-3 gap-4 grid-rows-3">
+      <section className="flex-1 grid grid-cols-2 sm:grid-cols-3 gap-2 md:gap-4">
         {currentSkills.map((skill) => (
           <SkillCard skill={skill} key={skill.title} />
         ))}
